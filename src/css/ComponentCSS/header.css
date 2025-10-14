@@ -1,0 +1,124 @@
+/* ---------------- HEADER WRAPPER ---------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 30px;
+  background: #fff;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------------- LOGO ---------------- */
+.logo-link {
+  display: flex;
+  height: 5vw;
+  overflow: hidden;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.logo {
+  height: 7vw;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+.nav-links.open {
+  display: block;
+}
+
+/* pill buttons for nav */
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 9999px;
+  background: #f3f4f6;
+  color: #444;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.nav-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ---------------- ICONS SECTION ---------------- */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.icon {
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.icon:hover {
+  transform: scale(1.1);
+}
+
+/* ---------------- CART BADGE ---------------- */
+
+/* ---------------- CTA BUTTON (login/profile) ---------------- */
+.cta-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgb(221, 220, 220);   /* lime green */
+  border: none;
+  border-radius: 9999px;
+  padding: 8px 18px;
+  font-weight: 600;
+  color: #595959;
+  cursor: pointer;
+  text-decoration: none; /* works for both <button> and <Link> */
+  transition: background 0.2s, transform 0.15s;
+}
+.cta-btn:hover {
+  background: #bef264;
+  transform: scale(1.05);
+}
+
+/* ---------------- MOBILE MENU TOGGLE ---------------- */
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    padding: 16px;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}

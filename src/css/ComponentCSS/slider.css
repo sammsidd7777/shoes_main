@@ -1,0 +1,13 @@
+.slider-banner{
+  height: 70vh;
+  width: 100%;
+  text-align: center;
+  margin: 1vw 0vw;
+  
+}
+
+.slider-video{
+  height: 70vh;
+  width: 85vw;
+  object-fit: cover;
+}

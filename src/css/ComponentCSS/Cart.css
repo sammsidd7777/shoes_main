@@ -1,0 +1,309 @@
+/* ================= Page Container ================= */
+.cart-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2vw;
+  padding-bottom: 5vh;
+  margin-top: 5vw;
+}
+
+.cart-container {
+  width: 90%;
+  margin: auto;
+}
+
+/* ================= Cart Header ================= */
+.cart-header {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  margin: 2rem 0;
+}
+
+.cart-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ================= Steps Progress ================= */
+.cart-steps {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.cart-steps .step {
+  position: relative;
+  padding-bottom: 0.5rem;
+  color: #777;
+}
+
+.cart-steps .step.active {
+  color: black;
+  font-weight: 600;
+}
+
+.cart-steps .step.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background: black;
+  border-radius: 2px;
+}
+
+/* ================= Cart Layout ================= */
+.cart-section {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* ================= Cart Items ================= */
+.cart-list {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-2px);
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-info {
+  flex: 1;
+  margin-left: 1rem;
+}
+
+.cart-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.cart-info p {
+  margin: 0.2rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ================= Cart Actions ================= */
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-actions button {
+  background: #eee;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.cart-actions button:hover {
+  background: #ddd;
+}
+
+.cart-actions span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.delete-icon {
+  color: red;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-left: 0.5rem;
+}
+
+/* ================= Order Summary ================= */
+.order-summary {
+  flex: 1;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.order-summary h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+/* Promo Input */
+.promo-box {
+  display: flex;
+  margin: 1.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.promo-box input {
+  flex: 1;
+  padding: 0.6rem;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.promo-box button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 0 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.promo-box button:hover {
+  background: #333;
+}
+
+/* Summary Lines */
+.summary-line,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.6rem 0;
+  font-size: 1rem;
+}
+
+.discount {
+  color: red;
+}
+
+.summary-total {
+  font-weight: 700;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+/* ================= Checkout Button ================= */
+.checkout-btn {
+  width: 100%;
+  padding: 1rem;
+  background: black;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #333;
+}
+
+/* ================= Payment Section ================= */
+.payment-section {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.payment-section h3 {
+  margin-bottom: 20px;
+}
+
+/* ================= Checkout Section ================= */
+.checkout-section {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.checkout-section h3 {
+  margin-bottom: 20px;
+}
+
+/* ================= Address Form ================= */
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.address-form input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.address-form input:focus {
+  border: 1px solid #ff5a5f;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 900px) {
+  .cart-section {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .cart-header h2 {
+    font-size: 22px;
+  }
+
+  .cart-section {
+    gap: 1rem;
+  }
+
+  .cart-item img {
+    width: 60px;
+    height: 60px;
+  }
+}

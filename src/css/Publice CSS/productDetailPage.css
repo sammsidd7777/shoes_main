@@ -1,0 +1,352 @@
+/* --- Product Detail Page --- */
+.product-detail-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Product Section */
+.product-detail-container {
+  display: flex;
+  flex-direction: column;
+  width: 85vw;
+}
+/* --- Right Info Section --- */
+.product-detail-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3vw;
+  margin: 5vh 0;
+  flex-wrap: wrap; /* stack on small screens */
+}
+
+.product-details {
+  margin: 8vh auto;
+  width: 60vw;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1vh;
+}
+
+.section-subtitle {
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 5vh;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2vh 5vw;
+}
+
+/* --- Accordion Items --- */
+.detail-item {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 1vh;
+}
+
+.detail-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #444;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1vh 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.detail-toggle:hover {
+  color: #000;
+}
+
+.detail-toggle span {
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.detail-content,
+.detail-item p {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* --- Sizes --- */
+.detail-item p button {
+  margin: 0.3rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.detail-item p button:hover {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+.detail-item p button.active {
+  background: #dc3545;
+  border-color: #dc3545;
+  color: #fff;
+}
+
+/* --- Colors --- */
+.color-options {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.color-swatch {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  font-size: 0; /* hide text inside */
+}
+
+.color-swatch:hover {
+  transform: scale(1.1);
+  border-color: #333;
+}
+
+.color-swatch.active {
+  border-color: #dc3545;
+  box-shadow: 0 0 6px rgba(220, 53, 69, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-details {
+    width: 90vw;
+  }
+  .main-image {
+    width: 80vw;
+    height: 60vw;
+  }
+  .thumbnails img {
+    width: 38vw;
+    height: 18vw;
+  }
+}
+
+/* Container for buttons */
+.product-action-buttons {
+  display: flex;
+  gap: 1rem; /* space between buttons */
+  margin-top: 2rem;
+  flex-wrap: wrap; /* wrap on smaller screens */
+}
+
+/* Buttons style */
+.product-action-buttons button {
+  
+  padding: 1vw 2vw;
+  margin: 0vw 2vw ;
+  border-radius: 10px ;
+  font-size: 1.2vw;
+  text-transform: uppercase;
+}
+
+/* Buy Now button */
+.product-action-buttons button:nth-of-type(1) {
+  background-color: #68030d; /* red */
+  color: #fff;
+}
+
+.product-action-buttons button:nth-of-type(1):hover {
+  background-color: #b02a37;
+}
+
+/* Add to Cart button */
+.product-action-buttons button:nth-of-type(2) {
+  background-color: #825e01; /* yellow */
+  color: #111;
+}
+
+.product-action-buttons button:nth-of-type(2):hover {
+  background-color: #ddb347;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-action-buttons {
+    flex-direction: column; /* stack buttons vertically on mobile */
+  }
+}
+
+
+
+
+
+
+
+/* --- Section Box --- */
+.section-box {
+  margin: 60px auto;
+  max-width: 85vw;
+  padding: 0 20px;
+  position: relative;
+}
+
+.section-box h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: left;
+  color: #222;
+}
+
+/* --- Carousel --- */
+.carousel-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* hide for Firefox */
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none; /* hide scrollbar for Chrome */
+}
+
+/* --- Card Section --- */
+.card-section {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1vw;
+}
+
+
+
+.card-section img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* --- Product Info --- */
+.price-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.price-icon h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  text-align: left;
+}
+
+.price-icon span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #dc3545; /* red price */
+}
+
+.price-icon p {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0;
+}
+
+/* --- Carousel Buttons --- */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 10;
+  font-size: 1.5rem;
+  color: #333;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+
+
+.carousel-btn.left {
+  left: -20px;
+}
+
+.carousel-btn.right {
+  right: -20px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .card-section {
+    width: 70vw;
+  }
+
+  .card-section img {
+    height: 50vw;
+  }
+
+  .carousel-btn.left {
+    left: 5px;
+  }
+
+  .carousel-btn.right {
+    right: 5px;
+  }
+}

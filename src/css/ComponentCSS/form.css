@@ -1,0 +1,120 @@
+/* Overlay */
+.auth-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal box */
+.auth-modal {
+  background: #fff;
+  width: 400px;
+  max-width: 90%;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: popupFade 0.3s ease-in-out;
+  text-align: center;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-btn:hover {
+  color: red;
+}
+
+.auth-modal h1 {
+  font-size: 1.6rem;
+  margin: 0.5rem 0 1.2rem;
+  color: #333;
+}
+
+.auth-modal h2 {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Inputs */
+.auth-modal input,
+.auth-modal select {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.auth-modal input:focus,
+.auth-modal select:focus {
+  border-color: #28a745;
+}
+
+/* Submit button */
+.auth-modal button[type="submit"] {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.9rem;
+  background: #28a745;
+  color: #fff;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-modal button[type="submit"]:hover {
+  background: #218838;
+}
+
+/* Error messages */
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+/* Toggle link */
+.toggle-link {
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toggle-link:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

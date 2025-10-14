@@ -1,0 +1,91 @@
+/* product-theme.css */
+
+/* Global */
+body {
+  background-color: #f4f6fb;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #3b82f6, #2563eb) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: #fff !important;
+}
+
+.nav-link {
+  color: #e0e7ff !important;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  color: #fff !important;
+  border-bottom: 2px solid #fff;
+}
+
+/* Buttons */
+.btn-dark {
+  background-color: #2563eb !important;
+  border: none;
+  color: #fff !important;
+}
+
+.btn-dark:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.btn-outline-primary {
+  border-color: #2563eb !important;
+  color: #2563eb !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #2563eb !important;
+  color: #fff !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ef4444 !important;
+  color: #fff !important;
+}
+
+/* Table */
+.table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table thead {
+  background-color: #dbeafe; /* light blue */
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #eff6ff; /* hover light blue */
+  transition: 0.2s;
+}
+
+/* Pagination */
+.pagination .page-item.active .page-link {
+  background-color: #2563eb;
+  border: none;
+  color: #fff;
+}
+
+.pagination .page-link {
+  color: #2563eb;
+  border: none;
+  background: transparent;
+}
+
+.pagination .page-link:hover {
+  background-color: #dbeafe;
+}

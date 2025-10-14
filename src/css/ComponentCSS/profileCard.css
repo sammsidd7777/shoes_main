@@ -1,0 +1,99 @@
+.profile-card {
+  position: fixed;
+  top: 5vw;
+  right: 20px;
+  width: 240px;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeScale 0.2s ease;
+  z-index: 999;
+}
+
+/* Close Button */
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #444;
+}
+.modal-close:hover {
+  color: #000;
+}
+
+/* Avatar + Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 0.5vw;
+  border-bottom: 0.1vh solid black;
+}
+.profile-avatar {
+  width: 3vw;
+  height: 3vw;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+.profile-header h4 {
+  margin: 0;
+  font-size: 1.2vw;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #222;
+}
+.user-role {
+  font-size: 0.8vw;
+  display: none;
+  color: #666;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1vw;
+  margin: 14px 0;
+}
+.quick-actions a {
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+.quick-actions a:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Logout Button */
+.profile-logout-btn {
+  width: 100%;
+  padding: 8px;
+  background: #282828;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.profile-logout-btn:hover {
+  background: #e63939;
+}
+
+/* Animation */
+@keyframes fadeScale {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

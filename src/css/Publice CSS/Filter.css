@@ -1,0 +1,201 @@
+/* === Filter Sidebar Container === */
+.filter-container {
+  width: 22vw;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2vh 1.5vw;
+  height: fit-content;
+  position: sticky;
+  top: calc(60px + 2vw); 
+}
+
+/* === Individual Filter Items === */
+.filter-container .filter-item {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1vh;
+}
+.filter-container .filter-item:last-child {
+  border-bottom: none;
+}
+
+/* === Filter Toggle Buttons === */
+.filter-container .filter-toggle {
+  background: none;
+  border: none;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  padding: 0.5vh 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.filter-container .filter-toggle:hover {
+  color: #e63946;
+}
+
+/* === Filter Options Containers === */
+.filter-container .filter-options,
+.filter-container .price-inputs,
+.filter-container .size-options,
+.filter-container .color-options {
+  margin-top: 1vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5vw;
+}
+
+/* === Text Options === */
+.filter-container .filter-option {
+  font-size: 0.9rem;
+  padding: 0.4vh 0.6vw;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+.filter-container .filter-option:hover {
+  background: #f5f5f5;
+}
+.filter-container .filter-option.active {
+  background: #e63946;
+  color: #fff;
+}
+
+/* === Price Inputs === */
+.filter-container .price-inputs input {
+  width: 45%;
+  padding: 0.4vh 0.5vw;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* === Size Buttons === */
+.filter-container .size-btn {
+  padding: 0.4vh 0.8vw;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  background: #fff;
+}
+.filter-container .size-btn:hover {
+  border-color: #e63946;
+}
+.filter-container .size-btn.active {
+  background: #e63946;
+  color: #fff;
+  border-color: #e63946;
+}
+
+/* === Color Swatches === */
+.filter-container .color-swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.filter-container .color-swatch:hover {
+  border-color: #555;
+}
+.filter-container .color-swatch.active {
+  border-color: #e63946;
+  box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.3);
+}
+
+/* === Arrow Icon === */
+.filter-container .filter-arrow {
+  font-size: 0.9rem;
+  transition: transform 0.2s;
+}
+.filter-container .filter-arrow.open {
+  transform: rotate(180deg);
+}
+
+/* === Reset Button === */
+.filter-container .reset-btn {
+  margin-top: 10px;
+  background-color: #dc3545; /* red color */
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.filter-container .reset-btn:hover {
+  background-color: #c82333; /* darker red on hover */
+}
+
+
+/* === Product List Container === */
+.filter-section .product-list {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 2vw;
+}
+
+/* === Product Card Link === */
+.filter-section .product-list .product-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* === Product Card === */
+.filter-section .product-list .product-card-link .product-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.filter-section .product-list .product-card-link .product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Hover lift effect */
+.filter-section .product-list .product-card-link .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Overlay effect (Check Out) */
+.filter-section .product-list .product-card-link .product-card::after {
+  content: "Check Out";
+  position: absolute;
+  bottom: -100%; /* hidden initially */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(159, 157, 157, 0.5);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: bottom 0.3s ease;
+  border-radius: 12px;
+}
+
+/* Slide overlay up on hover */
+.filter-section .product-list .product-card-link .product-card:hover::after {
+  bottom: 0;
+}

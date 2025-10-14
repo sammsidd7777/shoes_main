@@ -1,0 +1,27 @@
+/* Global Link styles */
+
+
+
+
+a {
+  text-decoration: none;      /* Remove underline */
+  color: #333;                /* Default color */
+  font-weight: 500;
+  padding: 8px 16px;          /* Spacing */
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for all links */
+a:hover {
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Active route style for NavLink */
+a.active {
+  color: #ff5722;
+  font-weight: 600;
+  background-color: #ffe0d6;
+}
+

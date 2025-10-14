@@ -1,0 +1,31 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh; /* Center vertically */
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+.spinner {
+  border: 6px solid #f3f3f3; /* Light gray background */
+  border-top: 6px solid #ff5722; /* Accent color */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 10px;
+}
+
+/* Spinner animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-container p {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}

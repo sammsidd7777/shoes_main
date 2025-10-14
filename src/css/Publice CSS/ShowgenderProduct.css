@@ -1,0 +1,51 @@
+/* Main container for gender product page */
+.gender-product-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2vw 0;
+    gap: 2vw;
+}
+
+/* Filter wrapper */
+.product-filters {
+    width: 85vw;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 2vw;
+}
+
+/* Main container: 2 columns */
+.filter-section {
+  width: 90vw;
+  margin: 0 auto;
+  display: flex;
+  gap: 3vw;
+  padding: 2vh 0;
+}
+
+/* Left side: filters *//* === Layout === */
+.filter-section {
+  display: flex;
+  gap: 2vw;
+  width: 100%;
+  padding: 2vh 2vw;
+  box-sizing: border-box;
+}
+
+.navigation{
+    width: 85vw;
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    color: black;
+    font-size: 0.8vw;
+    
+}
+
+.navigation:hover{
+   
+    color: rgb(250, 5, 5);
+    
+}
